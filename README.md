@@ -13,7 +13,7 @@ The goal was to train a small GAN, monitor the generator and the discriminator d
 [Google QuickDraw](https://github.com/googlecreativelab/quickdraw-dataset): 28×28 grayscale doodles from the *Quick, Draw!* game.
 10 categories × 6,000 images = 60,000 images: airplane, church, bicycle, cat, frog, snowflake, house, star, dragon, umbrella.
 
-![Real samples](images/real_samples.png)
+![Real samples](real_samples.png)
 
 The GAN is **unconditional**: it never sees the labels. The labels are used only to train a separate evaluation classifier.
 
@@ -45,10 +45,10 @@ The GAN is **unconditional**: it never sees the labels. The labels are used only
 ## Results
 
 ### Generated samples during training
-![Evolution of generated samples](images/evolution_comparison_all.png)
+![Evolution of generated samples](evolution_comparison_all.png)
 
 ### Training curves (DCGAN)
-![Training curves](images/training_curves.png)
+![Training curves](training_curves.png)
 
 ### Measures
 
@@ -61,7 +61,7 @@ The GAN is **unconditional**: it never sees the labels. The labels are used only
 | DCGAN – fast_disc | 0.573 | 2.48 | 9 | 0.245 | 0.283 | 10.93 |
 
 ### Class distribution of generated samples
-![Class distribution](images/class_distribution.png)
+![Class distribution](class_distribution.png)
 
 ---
 
