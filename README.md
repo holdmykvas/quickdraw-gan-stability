@@ -79,4 +79,4 @@ The GAN is **unconditional**: it never sees the labels. The labels are used only
 
 ## How to run
 
-Open `UGP_PRO5_GAN_QuickDraw.ipynb` in Google Colab, set **Runtime → Change runtime type → T4 GPU**, and run the cells in order. The dataset is downloaded automatically, and results are saved to Google Drive.
+Open `project5.ipynb` in Google Colab, set **Runtime → Change runtime type → T4 GPU**, and run the cells in order. The dataset is downloaded automatically, and results are saved to Google Drive.
